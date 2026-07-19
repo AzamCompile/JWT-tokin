@@ -4,5 +4,5 @@ from .models import Phone
 
 class PhoneSerializer(serializers.ModelSerializer):
     class Meta:
-        model=Phone
-        fields='__all__'
+        model = Phone
+        fields = '__all__'

@@ -1,17 +1,18 @@
 from rest_framework import serializers
 from .models import CustomUser
 
+
 class CustomUserSerializers(serializers.ModelSerializer):
     class Meta:
-        model=CustomUser
-        fields=[
+        model = CustomUser
+        fields = [
             'username',
             'email',
             'phone',
             'password'
         ]
         extra_kwargs = {
-            'password':{'write_only':True}
+            'password': {'write_only': True}
         }
 
     def create(self, validated_data):
